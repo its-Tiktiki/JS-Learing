@@ -1,0 +1,1 @@
+console.log("hihi first js code done!");
