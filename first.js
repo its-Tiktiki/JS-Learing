@@ -1,6 +1,10 @@
 console.log("hihi first js code done!");
 console.log("second line");
-let age = 24;
+// declearing 
+let age;
+
+// initializing 
+age = 24;
 let price = 99.99;
 let x = null;
 let name = "tony stark";
