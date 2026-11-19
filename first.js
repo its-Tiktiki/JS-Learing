@@ -10,8 +10,9 @@ let x = null;
 let name = "tony stark";
 let y = undefined;
 let isFollow = false;
+
+//printing
 console.log(isFollow);
-console.log
 age = 12;
 console.log(age);
 
