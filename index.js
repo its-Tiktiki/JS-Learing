@@ -65,7 +65,6 @@ const id2 = Symbol("id"); // even if the description is same, it will be unique
 
 console.log(number, bigint, float, bigfloat, string, boolean, nullvalue, undefinedvalue, undef);
 console.log(id1);
-console.log(id2);
 console.log(id1 == id2); // it return false bcz Symbol creats unique value every time it is called
 
 
