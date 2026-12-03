@@ -67,5 +67,3 @@ console.log(number, bigint, float, bigfloat, string, boolean, nullvalue, undefin
 console.log(id1);
 console.log(id1 == id2); // it return false bcz Symbol creats unique value every time it is called
 
-
-// non-primitive datatypes - object, array, function
