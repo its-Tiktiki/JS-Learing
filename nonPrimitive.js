@@ -19,3 +19,22 @@ console.log("checking type of the variables");
 console.log(typeof s);
 console.log(typeof arr);
 console.log(typeof obj);
+
+
+// non-primitive datatypes are mutable
+console.log("checking mutability of non-primitive datatypes");
+
+let a = [10, 20, 40];
+a.push(50);
+a[0] = 100;
+console.log(a);
+
+let object1 = {
+    name: "arpa",
+    age: 20
+}
+
+object1.name = "Rohan";
+
+console.log(object1.name);
+console.log(object1.age);

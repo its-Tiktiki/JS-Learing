@@ -18,3 +18,8 @@ console.log(age);
 
 // cant be changed 
 const a = 10;
+
+
+let na = "Arpa";
+na[0] = "b";
+console.log(na); // in js primitive data types are immutable
