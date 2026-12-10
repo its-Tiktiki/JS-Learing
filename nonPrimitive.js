@@ -38,3 +38,9 @@ object1.name = "Rohan";
 
 console.log(object1.name);
 console.log(object1.age);
+
+let object2 = object1;
+
+object2.name = "Aronno";
+
+console.log(object1.name); // it will print "Aronno" because object2 is a reference to object1, so when we change the name property of object2, it also changes the name property of object1. This is because both object1 and object2 are pointing to the same memory location where the object is stored.
