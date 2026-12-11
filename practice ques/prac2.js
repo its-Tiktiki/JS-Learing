@@ -2,6 +2,8 @@ let score = prompt("Enter your scorea: ");
 switch(score / 10){
     case 10:
     case 9:
+        alert("A+");
+        break;
     case 8:
         alert("A");
         break;
