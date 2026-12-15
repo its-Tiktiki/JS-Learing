@@ -20,3 +20,10 @@ const student = {
 for(let i in student){
     console.log(student[i]);
 }
+
+var st = 10;
+
+while(st > 0){
+    console.log(st);
+    st--;
+}
